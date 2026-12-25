@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imran Wadia | High Performance Badminton Coaching, Calgary</title>
+<meta name="description" content="Private badminton coaching in Calgary with Imran Wadia, Team Canada player, 2024 Thomas Cup Finals, 2023 European Games. For competitive players who want to go further.">
+<meta name="claude:search" content="A one-page personal website for a badminton coach in Calgary. It has a bold red and cream hero with a large name, a record of competition results, a method section with an annotated photo, how coaching works, pricing options, an about section, an FAQ and an application form. It looks like an athlete's personal brand site.">
+<meta property="og:title" content="Imran Wadia | High Performance Badminton Coaching, Calgary">
+<meta property="og:description" content="Private coaching for competitive badminton players in Calgary, with a current Team Canada player.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#111111">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#B3122E; --red-deep:#8C0D23; --cream:#F3EFE6; --ink:#111111;
+    --sand:#CFC9BC; --mute:#6B655A; --mute-dark:#B5B0A4;
+    --display:"Barlow Condensed",Impact,sans-serif; --body:Barlow,system-ui,sans-serif;
+    --max:1200px; --pad:clamp(20px,5vw,56px);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%;height:auto}
+  h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;letter-spacing:-.01em;margin:0}
+  h2{font-size:clamp(40px,6vw,72px);font-weight:800}
+  h3{font-size:clamp(24px,2.6vw,30px);font-weight:800}
+  p{margin:0}
+  a{color:inherit}
+  ul,ol{margin:0;padding:0}
+  .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+  .eyebrow{font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;font:700 19px/1 var(--display);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .12s ease,background .12s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .btn-ink{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+  .btn-ink:hover{background:#000}
+  .btn-cream{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+  .btn-outline-cream{color:var(--cream);border-color:rgba(243,239,230,.7)}
+  .btn-outline-cream:hover{border-color:var(--cream)}
+  .btn-red{background:var(--red);color:var(--cream);border-color:var(--red)}
+  .btn-red:hover{background:var(--red-deep)}
+  .btn-outline-ink{color:var(--ink);border-color:var(--ink)}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--cream);padding:10px 14px;z-index:100}
+  .skip:focus{left:8px}
+
+  /* header */
+  .site-header{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:1px solid var(--sand)}
+  .site-header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+  .logo{font:800 18px/1 var(--display);text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
+  .nav-list{display:flex;gap:28px;list-style:none;align-items:center}
+  .nav-list a{text-decoration:none;font-weight:500;font-size:15px}
+  .nav-list a:hover{text-decoration:underline;text-underline-offset:4px}
+  .nav-list .btn{min-height:40px;padding:0 18px;font-size:16px}
+  .menu{display:none}
+  @media (max-width:760px){
+    .nav-desktop{display:none}
+    .menu{display:block;position:relative}
+    .menu summary{list-style:none;cursor:pointer;font:700 17px/1 var(--display);text-transform:uppercase;letter-spacing:.08em;padding:10px 12px;border:2px solid var(--ink)}
+    .menu summary::-webkit-details-marker{display:none}
+    .menu[open] summary{background:var(--ink);color:var(--cream)}
+    .menu .nav-list{position:absolute;right:0;top:calc(100% + 8px);flex-direction:column;align-items:stretch;gap:0;background:var(--cream);border:2px solid var(--ink);min-width:220px}
+    .menu .nav-list li{border-bottom:1px solid var(--sand)}
+    .menu .nav-list li:last-child{border-bottom:0;padding:12px}
+    .menu .nav-list a:not(.btn){display:block;padding:14px 16px}
+  }
+
+  /* hero */
+  .hero{position:relative;background:var(--cream);overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:46fr 54fr;min-height:720px}
+  .hero-red{background:var(--ink);color:var(--cream);padding:300px var(--pad) 64px;display:flex;flex-direction:column;justify-content:flex-end}
+  .hero-red .eyebrow{color:rgba(243,239,230,.8);margin-bottom:20px}
+  .hero h1{font-size:clamp(40px,4.4vw,58px);font-weight:800;max-width:520px;margin-bottom:16px}
+  .hero-red p.lead{font-size:clamp(16px,1.4vw,18px);max-width:460px;color:rgba(243,239,230,.86);margin-bottom:28px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-photo{position:relative;padding:250px var(--pad) 48px 48px}
+  .hero-photo figure{margin:0;position:relative;height:100%;min-height:320px;background:var(--ink)}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;position:absolute;inset:0}
+  .hero-photo figcaption{position:absolute;left:24px;top:20px;color:var(--cream);text-shadow:0 1px 8px rgba(0,0,0,.7);font:600 13px/1.5 var(--body);letter-spacing:.08em;text-transform:uppercase}
+  .hero-photo figcaption b{display:block;font:800 56px/1 var(--display);color:var(--red);text-shadow:0 1px 6px rgba(0,0,0,.5)}
+  .bigname{position:absolute;left:var(--pad);top:84px;font:800 clamp(120px,19vw,250px)/.78 var(--display);text-transform:uppercase;letter-spacing:-.02em;color:var(--cream);mix-blend-mode:difference;z-index:2;pointer-events:none;white-space:nowrap}
+  .bigname span{color:inherit}
+  .strip{list-style:none;display:flex;gap:0;background:var(--red);color:var(--cream);overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+  .strip::-webkit-scrollbar{display:none}
+  .strip li{padding:14px 28px;font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;border-right:1px solid rgba(243,239,230,.15)}
+  .strip li:first-child{padding-left:var(--pad)}
+  @media (max-width:860px){
+    .hero{background:var(--ink)}
+    .hero-grid{grid-template-columns:1fr;min-height:0}
+    .hero-photo{order:-1;padding:calc(64px + 30vw) var(--pad) 0}
+    .hero-photo figure{aspect-ratio:16/10;min-height:0}
+    .hero-red{padding:28px var(--pad) 48px}
+    .bigname{top:64px;font-size:clamp(96px,30vw,180px)}
+  }
+  @media (max-width:860px) and (min-width:521px){.hero-photo{padding-top:230px}}
+
+  /* sections */
+  section{padding:clamp(64px,8vw,112px) 0}
+  .dark{background:var(--ink);color:var(--cream)}
+  .red{background:var(--red);color:var(--cream)}
+  .sec-head{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:clamp(32px,4vw,56px)}
+  .sec-head .eyebrow{color:var(--red)}
+  .dark .sec-head .eyebrow,.red .sec-head .eyebrow{color:var(--sand)}
+  .sec-head p{max-width:560px;font-size:18px}
+  @media (min-width:860px){.sec-head{grid-template-columns:1fr 1fr;align-items:end}.sec-head p{justify-self:end}}
+
+  /* record */
+  .record-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-top:1px solid rgba(243,239,230,.2)}
+  .record-list li{padding:32px 24px 32px 0;border-bottom:1px solid rgba(243,239,230,.2)}
+  .record-list figure{margin:0 0 24px;background:#000}
+  .record-list img{width:100%;aspect-ratio:3/2;object-fit:cover}
+  .record-list .y{font:600 13px/1 var(--body);letter-spacing:.14em;color:var(--sand);margin-bottom:36px}
+  .record-list .t{font:800 30px/1 var(--display);text-transform:uppercase;margin-bottom:10px}
+  .record-list .d{color:var(--mute-dark);font-size:15px}
+  @media (min-width:860px){.record-list li{padding-right:40px}}
+
+  /* who */
+  .who-grid{display:grid;grid-template-columns:1fr;gap:40px}
+  @media (min-width:860px){.who-grid{grid-template-columns:5fr 7fr;gap:64px}}
+  .who-photo{margin:0;background:var(--ink)}
+  .who-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:62% 35%}
+  .who-photo figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+  .who-grid .note{margin-top:32px}
+  .checks{list-style:none;counter-reset:c}
+  .checks li{counter-increment:c;display:grid;grid-template-columns:48px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--sand);font-size:18px;font-weight:500;align-items:baseline}
+  .checks li::before{content:"0" counter(c);font:800 28px/1 var(--display);color:var(--red)}
+  .note{background:var(--ink);color:var(--cream);padding:28px;align-self:start}
+  .note p{color:var(--mute-dark);font-size:16px}
+  .note p+p{margin-top:12px}
+  .note strong{color:var(--cream)}
+
+  /* method */
+  .method-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:start}
+  @media (min-width:900px){.method-grid{grid-template-columns:1fr 1fr;gap:56px}}
+  .annotated{margin:0;position:relative;background:var(--ink)}
+  .annotated img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%}
+  .annotated li:nth-child(1)::before{left:auto;right:-24px}
+  .annotated figcaption{position:absolute;inset:0;pointer-events:none}
+  .annotated ul{list-style:none}
+  .annotated li{position:absolute;max-width:190px;background:rgba(17,17,17,.88);border:1px solid rgba(243,239,230,.4);color:var(--cream);padding:8px 10px;font:500 12px/1.4 var(--body)}
+  .annotated li b{display:block;font:800 13px/1 var(--display);letter-spacing:.08em;color:var(--sand);margin-bottom:4px}
+  .annotated li::before{content:"";position:absolute;width:10px;height:10px;background:var(--red);border:2px solid var(--cream);border-radius:50%;left:-24px;top:10px}
+  @media (max-width:600px){
+    .annotated figcaption{position:static;background:var(--ink);padding:4px 16px 8px}
+    .annotated li{position:static;max-width:none;border:0;border-top:1px solid rgba(243,239,230,.2);padding:12px 0;background:none;font-size:14px}
+    .annotated li:first-child{border-top:0}
+    .annotated li::before{display:none}
+    .annotated li b{display:inline;margin-right:8px}
+  }
+  .pillars{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:2px solid var(--ink);margin-top:40px}
+  .pillars li{padding:24px 24px 24px 0;border-bottom:1px solid var(--sand)}
+  .pillars li:nth-child(odd){border-right:1px solid var(--sand);padding-right:24px}
+  .pillars li:nth-child(even){padding-left:24px}
+  .pillars .n{font:800 13px/1 var(--display);letter-spacing:.1em;color:var(--red);margin-bottom:12px}
+  .pillars h3{margin-bottom:8px;font-size:24px}
+  .pillars p{font-size:15px;color:var(--mute)}
+  @media (max-width:520px){.pillars{grid-template-columns:1fr}.pillars li:nth-child(odd){border-right:0;padding-right:0}.pillars li:nth-child(even){padding-left:0}}
+  .quote{margin:48px 0 0;border-left:6px solid var(--red);padding:8px 0 8px 24px}
+  .quote p{font:700 clamp(26px,3vw,36px)/1.1 var(--display);text-transform:uppercase}
+  .quote footer{margin-top:12px;font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+
+  /* watch */
+  .video{position:relative;background:#000;aspect-ratio:16/9;overflow:hidden}
+  .video img{width:100%;height:100%;object-fit:cover;opacity:.9}
+  .video .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--cream)}
+  .video .play span{display:inline-flex;align-items:center;gap:14px;background:var(--red);padding:18px 30px;font:800 20px/1 var(--display);text-transform:uppercase;letter-spacing:.06em;transition:transform .12s ease}
+  .video .play:hover span{transform:scale(1.04)}
+  .video .play svg{width:22px;height:22px;fill:currentColor}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .video-cap{margin-top:14px;font-size:14px;color:var(--mute-dark)}
+
+  /* shuttle lab */
+  .sl-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:start}
+  @media (min-width:900px){.sl-grid{grid-template-columns:7fr 5fr;gap:64px}}
+  .sl-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .sl-figure{margin:0}
+  .sl-figure a{display:block;background:var(--ink)}
+  .sl-figure img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 30%}
+  .sl-figure figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+
+  /* how */
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s}
+  .steps li{counter-increment:s;padding:32px 24px 32px 0;border-top:2px solid var(--cream)}
+  .steps li::before{content:"0" counter(s);display:block;font:800 13px/1 var(--display);letter-spacing:.1em;color:var(--sand);margin-bottom:24px}
+  .steps .ico{display:block;width:64px;height:64px;margin-bottom:24px;color:#E0334F}
+  .steps h3{margin-bottom:10px;font-size:26px;color:#E0334F}
+  .steps p{color:var(--mute-dark);font-size:15px}
+  @media (max-width:600px){.steps li{display:grid;grid-template-columns:64px 1fr;gap:4px 20px;padding:24px 0}.steps li::before{grid-column:1/-1;margin-bottom:8px}.steps .ico{grid-row:2/4;width:48px;height:48px;margin:0}}
+
+  /* options */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+  .card{background:#fff;border:2px solid var(--ink);padding:32px;display:flex;flex-direction:column;gap:20px}
+  .card.feature{background:var(--ink);color:var(--cream)}
+  .card .k{font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+  .card.feature .k{color:var(--sand)}
+  .card .price{font:800 clamp(40px,11vw,56px)/1 var(--display)}
+  .card .price small{display:block;font:500 14px/1.4 var(--body);text-transform:none;letter-spacing:0;color:var(--mute);margin-top:8px}
+  .card.feature .price small{color:var(--mute-dark)}
+  .card ul{list-style:none;display:grid;gap:10px;font-size:15px}
+  .card ul li{padding-left:22px;position:relative}
+  .card ul li::before{content:"";position:absolute;left:0;top:9px;width:10px;height:3px;background:var(--red)}
+  .card .btn{margin-top:auto}
+  .placeholder{background:#FFE9A8;color:#5A4600;padding:0 6px;font-weight:600}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:start}
+  @media (min-width:860px){.about-grid{grid-template-columns:5fr 7fr;gap:64px}}
+  .about-grid figure{margin:0}
+  .about-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;filter:grayscale(1)}
+  .about-grid figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+  .about p{font-size:18px;max-width:620px}
+  .about p+p{margin-top:18px}
+  .facts{margin:36px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:2px solid var(--ink)}
+  .facts div{padding:18px 16px 18px 0;border-bottom:1px solid var(--sand)}
+  .facts dt{font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+  .facts dd{margin:0;font-weight:500}
+  @media (max-width:520px){.facts{grid-template-columns:1fr}}
+  .gallery{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+  .gallery img{width:100%;aspect-ratio:3/2;object-fit:cover}
+  .gallery figure{margin:0}
+  .gallery figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+
+  /* faq */
+  .faq{max-width:820px}
+  .faq details{border-top:1px solid var(--ink)}
+  .faq details:last-child{border-bottom:1px solid var(--ink)}
+  .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;align-items:center;padding:22px 0;font:800 24px/1.1 var(--display);text-transform:uppercase}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font:800 32px/1 var(--display);color:var(--red);flex:none}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq .a{padding:0 0 24px;max-width:680px;color:#2A2823}
+
+  /* apply */
+  .apply-grid{display:grid;grid-template-columns:1fr;gap:40px}
+  @media (min-width:900px){.apply-grid{grid-template-columns:5fr 7fr;gap:64px}}
+  .apply .lead{font-size:18px;color:rgba(243,239,230,.88);max-width:440px;margin-top:20px}
+  .apply .lead+.lead{margin-top:14px}
+  form{display:grid;grid-template-columns:1fr 1fr;gap:20px 20px;background:var(--cream);color:var(--ink);padding:clamp(24px,4vw,40px)}
+  .field{display:grid;gap:8px}
+  .field.full{grid-column:1/-1}
+  @media (max-width:600px){form{grid-template-columns:1fr}.field{grid-column:1/-1}}
+  label{font:600 13px/1 var(--body);letter-spacing:.12em;text-transform:uppercase}
+  label small{display:block;font:400 13px/1.4 var(--body);text-transform:none;letter-spacing:0;color:var(--mute);margin-top:4px}
+  input,select,textarea{width:100%;font:400 17px/1.4 var(--body);color:var(--ink);background:#fff;border:2px solid var(--ink);padding:12px 14px;border-radius:0;min-height:48px}
+  textarea{min-height:120px;resize:vertical}
+  select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+  form .btn{grid-column:1/-1;justify-self:start}
+  .form-note{grid-column:1/-1;font-size:14px;color:var(--mute)}
+  .thanks{grid-column:1/-1;background:var(--ink);color:var(--cream);padding:20px 24px;font-size:17px}
+  .thanks[hidden]{display:none}
+
+  /* footer */
+  .site-footer{background:var(--ink);color:var(--cream);padding:48px 0}
+  .site-footer .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:flex-start}
+  .site-footer .logo{color:var(--cream)}
+  .site-footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:12px 28px;font-size:15px}
+  .site-footer a{color:var(--cream)}
+  .site-footer small{display:block;width:100%;color:var(--mute-dark);font-size:13px;margin-top:8px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top">Wadia / Coaching</a>
+    <nav class="nav-desktop" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="#coaching">Coaching</a></li>
+        <li><a href="#method">Method</a></li>
+        <li><a href="#record">Record</a></li>
+        <li><a href="#shuttlelab">Online</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a class="btn btn-ink" href="#apply">Apply</a></li>
+      </ul>
+    </nav>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#coaching">Coaching</a></li>
+          <li><a href="#method">Method</a></li>
+          <li><a href="#record">Record</a></li>
+          <li><a href="#shuttlelab">Online</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a class="btn btn-ink" href="#apply">Apply</a></li>
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title" style="padding:0">
+    <p class="bigname" aria-hidden="true">WAD<span>IA</span></p>
+    <div class="hero-grid">
+      <div class="hero-red">
+        <p class="eyebrow">Private badminton coaching · Calgary</p>
+        <h1 id="hero-title">Coaching for players who compete.</h1>
+        <p class="lead">Private sessions in Calgary with a current Team Canada player. Technique, tactics and the habits that hold up under pressure.</p>
+        <div class="hero-cta">
+          <a class="btn btn-red" href="#apply">Apply now</a>
+          <a class="btn btn-outline-cream" href="#record">See the record</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <figure>
+          <img src="images/portrait-racket.webp" width="1102" height="1072" alt="Imran Wadia holding a racket up in front of him, racket face toward the camera" fetchpriority="high">
+          <figcaption><b>CAN</b>Team Canada</figcaption>
+        </figure>
+      </div>
+    </div>
+    <ul class="strip" aria-label="Highlights">
+      <li>Thomas Cup Finals 2024</li>
+      <li>European Games 2023</li>
+      <li>CCAA Player of the Year 2018</li>
+      <li>Senior Coach, Gao Badminton Tao</li>
+      <li>Head Coach, Shuttle Lab</li>
+      <li>Calgary, Alberta</li>
+    </ul>
+  </section>
+
+  <section class="dark" id="record" aria-labelledby="record-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">The record</p><h2 id="record-title">Still competing. Still learning.</h2></div>
+        <p>Most coaches stopped playing years ago. Imran is on the international circuit now, which means the advice you get on Tuesday was tested on Saturday.</p>
+      </div>
+      <ul class="record-list">
+        <li><figure><img src="images/thomas-cup-2024-getty.jpg" width="1200" height="800" alt="Imran Wadia and Nyl Yakura playing men's doubles for Canada at the Thomas Cup Finals 2024 in Chengdu" loading="lazy"></figure><p class="y">2024</p><p class="t">Thomas Cup Finals</p><p class="d">Chengdu, China. Men's doubles for Canada against China in the group stage.</p></li>
+        <li><figure><img src="images/european-games-2023.webp" width="1080" height="720" alt="Imran Wadia reaching for an overhead shot at the 2023 European Games in Tarnow, Poland" loading="lazy"></figure><p class="y">2023</p><p class="t">European Games</p><p class="d">Krakow and Malopolska, Poland. Men's singles for Canada.</p></li>
+        <li><figure><img src="images/ccaa-2018.jpg" width="670" height="445" alt="Imran Wadia receiving the CCAA Male Badminton Player of the Year award in 2018" loading="lazy"></figure><p class="y">2018</p><p class="t">CCAA Player of the Year</p><p class="d">Canada's top collegiate men's player, with a 9 and 0 singles record for NAIT that season.</p></li>
+        <li><figure><img src="images/hero-serve.jpg" width="750" height="500" alt="Imran Wadia serving in a match, with a scoreboard behind him reading Wadia Imran, Canada" loading="lazy"></figure><p class="y">Now</p><p class="t">Senior Coach</p><p class="d">High performance team at Gao Badminton Tao, Calgary. Head Coach online at Shuttle Lab.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="coaching" aria-labelledby="who-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Who it's for</p><h2 id="who-title">Players who are already competing.</h2></div>
+        <p>Private coaching works best when the player brings a goal and the habit of training. Most of the athletes Imran works with fit this list.</p>
+      </div>
+      <div class="who-grid">
+        <figure class="who-photo">
+          <img src="images/match-lunge.webp" width="1481" height="2000" alt="Imran Wadia in a low lunge during a match in Canada" loading="lazy">
+          <figcaption>Canadian circuit</figcaption>
+        </figure>
+        <div>
+        <ol class="checks">
+          <li>You play tournaments regularly and want to win more of them.</li>
+          <li>You want to move up through provincial and national draws.</li>
+          <li>You train every week and want that time to count.</li>
+          <li>You want more attention than a group session can give.</li>
+          <li>You have a goal for the season and are ready to work for it.</li>
+        </ol>
+        <aside class="note" aria-label="A note on fit">
+          <p><strong>A note on fit.</strong> Spots are limited so that every player gets real attention. Imran takes on a small number of athletes at a time.</p>
+          <p>If you're newer to the game, a club programme will give you more court time for your money. Ask and he'll point you to one.</p>
+        </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="method-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">The method</p><h2 id="method-title">Understand the shot. Then own it.</h2></div>
+        <p>Every session starts with why. Technique, movement and decisions are broken down, rebuilt and tested in match play until they hold up on their own.</p>
+      </div>
+      <div class="method-grid">
+        <figure class="annotated">
+          <img src="images/portrait-coach.webp" width="1110" height="1110" alt="Imran Wadia with a racket over his shoulder" loading="lazy">
+          <figcaption>
+            <ul>
+              <li style="left:12%;top:20%"><b>01 Eyes</b>Read the opponent's preparation before the shuttle leaves the racket.</li>
+              <li style="left:56%;top:46%"><b>02 Contact</b>Racket face and timing at the moment of impact.</li>
+              <li style="left:22%;top:72%"><b>03 Grip</b>Pressure on for power, pressure off for touch.</li>
+            </ul>
+          </figcaption>
+        </figure>
+        <div>
+          <ul class="pillars">
+            <li><p class="n">01</p><h3>Technique</h3><p>Stroke quality, footwork, consistency, attack and defence. The fundamentals, done properly.</p></li>
+            <li><p class="n">02</p><h3>Tactics</h3><p>Patterns of play, shot selection, positioning and how to build a rally against a specific opponent.</p></li>
+            <li><p class="n">03</p><h3>Match performance</h3><p>Preparation, routines, decisions under pressure and honest review after every tournament.</p></li>
+            <li><p class="n">04</p><h3>Your plan</h3><p>Two or three priorities chosen for you, in an order that moves results fastest.</p></li>
+          </ul>
+          <blockquote class="quote">
+            <p>The more you understand why you're learning something, the faster you grow.</p>
+            <footer>Imran Wadia</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="watch" aria-labelledby="watch-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">On court</p><h2 id="watch-title">Watch him play.</h2></div>
+        <p>Men's singles final at the Alberta Series, B-Active. The full match, so you can see how the method looks when the score is close.</p>
+      </div>
+      <div class="video" id="video" data-id="6meyO5TIeho">
+        <img src="images/video-alberta-series.jpg" width="1000" height="563" alt="Imran Wadia on court in the Alberta Series men's singles final" loading="lazy">
+        <a class="play" href="https://www.youtube.com/watch?v=6meyO5TIeho"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Play the final</span></a>
+      </div>
+      <p class="video-cap">Imran Wadia vs Andy Ko, men's singles final, Alberta Series at B-Active. Video by Brandon Redekop on YouTube.</p>
+    </div>
+  </section>
+
+  <section class="dark" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">How it works</p><h2 id="how-title">A simple pathway.</h2></div>
+        <p>Five steps from first contact to a weekly rhythm. Nothing is booked until the fit is right.</p>
+      </div>
+      <ol class="steps">
+        <li><svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="2"/><path d="M22 18h20M22 27h20M22 36h12"/><circle cx="42" cy="46" r="7"/><path d="M38.5 46l2.5 2.5 4.5-5"/></svg><h3>Apply</h3><p>Share your level, tournament history and goals. It takes two minutes.</p></li>
+        <li><svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 32C18 14 46 14 58 32 46 50 18 50 6 32z"/><circle cx="32" cy="32" r="9"/><circle cx="32" cy="32" r="2.5" fill="currentColor" stroke="none"/></svg><h3>Assess</h3><p>One session on court to see what's limiting your game right now.</p></li>
+        <li><svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="30" cy="34" r="22"/><circle cx="30" cy="34" r="13"/><circle cx="30" cy="34" r="4" fill="currentColor" stroke="none"/><path d="M30 34L56 8M46 8h10v10"/></svg><h3>Prioritise</h3><p>Agree the two or three things that will move your results fastest.</p></li>
+        <li><svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="14" width="48" height="42" rx="2"/><path d="M8 25h48M20 8v10M44 8v10"/><circle cx="19" cy="36" r="3" fill="currentColor" stroke="none"/><circle cx="32" cy="36" r="3" fill="currentColor" stroke="none"/><circle cx="45" cy="36" r="3" fill="currentColor" stroke="none"/><circle cx="19" cy="47" r="3" fill="currentColor" stroke="none"/><circle cx="32" cy="47" r="3"/><circle cx="45" cy="47" r="3"/></svg><h3>Train weekly</h3><p>Consistent sessions with homework between, so progress compounds.</p></li>
+        <li><svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 58V40h16v18M24 58V30h16v28M42 58V46h16v12M6 58h52"/><circle cx="32" cy="21" r="3.5"/><path d="M29 18.5L23 6M32 17.5V4M35 18.5L41 6M25 10h14"/></svg><h3>Compete</h3><p>Match review after every tournament, and the plan adjusts.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="options" aria-labelledby="options-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Coaching options</p><h2 id="options-title">Pick a rhythm.</h2></div>
+        <p>Weekly coaching is recommended for anyone who wants lasting change. Single sessions are there for assessments and tournament prep.</p>
+      </div>
+      <ul class="cards">
+        <li class="card">
+          <p class="k">Single session</p>
+          <p class="price"><span class="placeholder">[PRICE]</span><small>per 60-minute session</small></p>
+          <ul>
+            <li>One-to-one on court</li>
+            <li>Good for an assessment or a tune-up before an event</li>
+            <li>Written priorities after the session</li>
+          </ul>
+          <a class="btn btn-outline-ink" href="#apply">Apply</a>
+        </li>
+        <li class="card feature">
+          <p class="k">Monthly block</p>
+          <p class="price"><span class="placeholder">[PRICE]</span><small>four 60-minute sessions</small></p>
+          <ul>
+            <li>Weekly one-to-one coaching</li>
+            <li>Individual development priorities</li>
+            <li>Tournament preparation where it fits</li>
+            <li>Match discussion and review</li>
+            <li>Ongoing plan between sessions</li>
+          </ul>
+          <a class="btn btn-cream" href="#apply">Apply</a>
+        </li>
+        <li class="card">
+          <p class="k">Tournament coaching</p>
+          <p class="price">By arrangement<small>for selected athletes</small></p>
+          <ul>
+            <li>Match tactics and opponent analysis</li>
+            <li>Between-game coaching</li>
+            <li>Competition routines</li>
+            <li>Post-match development priorities</li>
+          </ul>
+          <a class="btn btn-outline-ink" href="#apply">Ask about it</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="shuttlelab" aria-labelledby="sl-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Online coaching</p><h2 id="sl-title">Head Coach at Shuttle Lab.</h2></div>
+        <p>Imran is one of the three coaches behind Shuttle Lab, an online badminton coaching community for serious club players anywhere in the world.</p>
+      </div>
+      <div class="sl-grid">
+        <div>
+          <ol class="checks">
+            <li>Upload a match and get it back with timestamped notes from Imran, Justin Ma or Kevin Barkman.</li>
+            <li>Unlimited reviews, weekly live calls and a training plan for the week.</li>
+            <li>A library of guides and technique videos, with 13 of the guides written by Imran.</li>
+          </ol>
+          <p class="sl-cta"><a class="btn btn-red" href="https://www.joinshuttlelab.com/">Visit Shuttle Lab</a><a class="btn btn-outline-ink" href="https://www.joinshuttlelab.com/coaches#imran">Imran's coach profile</a></p>
+        </div>
+        <figure class="sl-figure">
+          <a href="https://www.youtube.com/shorts/FtRNCkyDuqE"><img src="images/shuttlelab-short.jpg" width="1280" height="720" alt="Imran Wadia answering what world-class players think of online badminton coaching" loading="lazy"></a>
+          <figcaption>Imran on online coaching, with Badminton Justin. Watch the Short on YouTube.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">About Imran</p><h2 id="about-title">From Alberta to the world stage.</h2></div>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="images/portrait-bw.webp" width="974" height="1072" alt="Imran Wadia, black-and-white portrait, arms crossed, smiling" loading="lazy">
+          <figcaption>Imran Wadia, Calgary</figcaption>
+        </figure>
+        <div>
+          <p>Imran's dad put a racket in his hand as a kid. He has represented Team Alberta and Team Canada ever since, in singles and doubles, at national and international events.</p>
+          <p>At NAIT in Edmonton he went a perfect 9 and 0 in singles, won the ACAC doubles title and was named the CCAA's Male Badminton Player of the Year in 2018. He has since played for Canada at the 2023 European Games in Poland and the 2024 Thomas Cup Finals in China, and he still competes on the BWF circuit.</p>
+          <p>As a senior coach on Gao Badminton Tao's high performance team in Calgary, his focus is fundamentals and fine-tuning technique. Online, he is Head Coach at Shuttle Lab, where club players around the world send him their matches for review. His favourite part of the job is watching a player he coaches win a match they used to lose.</p>
+          <dl class="facts">
+            <div><dt>Represents</dt><dd>Canada, singles and doubles</dd></div>
+            <div><dt>Based in</dt><dd>Calgary, Alberta</dd></div>
+            <div><dt>Coaches at</dt><dd>Gao Badminton Tao, senior coach</dd></div>
+            <div><dt>Online</dt><dd>Head Coach, Shuttle Lab</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Questions</p><h2 id="faq-title">Before you apply.</h2></div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Where do sessions happen?</summary>
+          <p class="a">In Calgary, at <span class="placeholder">[VENUE]</span>. Court booking is handled for you.</p>
+        </details>
+        <details>
+          <summary>What age and level do you coach?</summary>
+          <p class="a">The focus is competitive juniors who play tournaments. Adults who compete are welcome to apply too. The application asks for your level and recent events so Imran can judge fit before anything is booked.</p>
+        </details>
+        <details>
+          <summary>Do you coach doubles as well as singles?</summary>
+          <p class="a">Yes. Imran plays both for Canada and coaches both. The method is the same: understand the shot, then own it.</p>
+        </details>
+        <details>
+          <summary>How quickly will I hear back?</summary>
+          <p class="a">Within <span class="placeholder">[DAYS]</span> days. If there's a waiting list for weekly spots, you'll be told where you sit on it.</p>
+        </details>
+        <details>
+          <summary>Can parents watch?</summary>
+          <p class="a">Yes. Parents are welcome courtside, and the session notes are shared with them for players under 18.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="red apply" id="apply" aria-labelledby="apply-title">
+    <div class="wrap">
+      <div class="apply-grid">
+        <div>
+          <p class="eyebrow">Apply for coaching</p>
+          <h2 id="apply-title" style="margin-top:16px">Take the next step.</h2>
+          <p class="lead">Imran works with a limited number of players. This short application tells him your current level and goals.</p>
+          <p class="lead">Selected applicants are contacted directly to talk through availability and whether the coaching is a good fit.</p>
+        </div>
+        <form id="apply-form" action="#apply" method="post" novalidate>
+          <div class="field">
+            <label for="player">Player's name</label>
+            <input id="player" name="player" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="age">Player's age</label>
+            <input id="age" name="age" type="number" min="6" max="99" inputmode="numeric" required>
+          </div>
+          <div class="field full">
+            <label for="guardian">Parent or guardian's name <small>Needed if the player is under 18.</small></label>
+            <input id="guardian" name="guardian" type="text">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="level">Current level</label>
+            <select id="level" name="level" required>
+              <option value="">Choose one</option>
+              <option>Club</option>
+              <option>Provincial</option>
+              <option>National</option>
+              <option>International</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="events">Tournaments in the last 12 months</label>
+            <select id="events" name="events" required>
+              <option value="">Choose one</option>
+              <option>None yet</option>
+              <option>1 to 3</option>
+              <option>4 to 8</option>
+              <option>9 or more</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="goals">Goals for the next 12 months</label>
+            <textarea id="goals" name="goals" required></textarea>
+          </div>
+          <div class="field full">
+            <label for="availability">Weekly availability <small>Days and times that usually work.</small></label>
+            <input id="availability" name="availability" type="text">
+          </div>
+          <button class="btn btn-ink" type="submit">Send application</button>
+          <p class="thanks" id="thanks" hidden tabindex="-1">Thanks. Your application is in. Imran will be in touch.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="logo" href="#top">Wadia / Coaching</a>
+    <ul>
+      <li><a href="https://www.instagram.com/imranwadia/">Instagram</a></li>
+      <li><a href="https://bwfbadminton.com/player/79256/imran-wadia">BWF profile</a></li>
+      <li><a href="https://www.joinshuttlelab.com/coaches#imran">Shuttle Lab</a></li>
+      <li><span class="placeholder">[EMAIL]</span></li>
+      <li>Calgary, Alberta</li>
+    </ul>
+    <small>© 2026 Imran Wadia. Photos courtesy of Gao Badminton Tao, Lightscope Films, the CCAA and Getty Images.</small>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Imran Wadia",
+  "jobTitle": "Badminton coach",
+  "description": "High performance badminton coach in Calgary and Team Canada player.",
+  "nationality": "Canada",
+  "homeLocation": {"@type": "Place", "name": "Calgary, Alberta, Canada"},
+  "worksFor": [
+    {"@type": "SportsOrganization", "name": "Gao Badminton Tao"},
+    {"@type": "Organization", "name": "Shuttle Lab", "url": "https://www.joinshuttlelab.com/"}
+  ],
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Northern Alberta Institute of Technology"},
+  "sameAs": [
+    "https://www.instagram.com/imranwadia/",
+    "https://bwfbadminton.com/player/79256/imran-wadia",
+    "https://www.joinshuttlelab.com/coaches#imran"
+  ]
+}
+</script>
+<script>
+  (function(){
+    var video=document.getElementById('video');
+    var play=video&&video.querySelector('.play');
+    if(play&&video.dataset.id){
+      play.addEventListener('click',function(e){
+        e.preventDefault();
+        var f=document.createElement('iframe');
+        f.src='https://www.youtube-nocookie.com/embed/'+video.dataset.id+'?autoplay=1';
+        f.title='Imran Wadia vs Andy Ko, Alberta Series men\'s singles final';
+        f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.setAttribute('allowfullscreen','');
+        video.replaceChildren(f);
+      });
+    }
+    var form=document.getElementById('apply-form');
+    var thanks=document.getElementById('thanks');
+    if(!form)return;
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!form.reportValidity())return;
+      /* Connect a form service here (Netlify Forms, Formspree, Basin) before launch. */
+      form.reset();
+      thanks.hidden=false;
+      thanks.focus();
+    });
+  })();
+</script>
+</body>
+</html>
